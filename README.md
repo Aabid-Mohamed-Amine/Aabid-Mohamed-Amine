@@ -14,7 +14,10 @@
 ---
 
 ### 🎓 About Me
-I am a Second-year Master's student in **Data Science and Engineering** at Mohammed V University in Rabat, passionate about **Data Science**, **Machine Learning**, and **AI**. I'm actively looking for a data science internship to contribute to innovative projects, either remotely or in person.
+**AI & Data Science Enthusiast | Data Engineer | Machine Learning**
+
+Master's graduate in Data Science and Engineering, passionate about AI, Data Science, and Machine Learning. Experienced in building AI-powered applications, developing data-driven solutions, and applying machine learning to real-world challenges. Eager to contribute to innovative AI and data projects.
+
 
 ---
 
